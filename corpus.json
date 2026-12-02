@@ -1,0 +1,21 @@
+{
+ "corpus": "br/rio-de-janeiro/barra-do-pirai/acts",
+ "path": "brazil/rio-de-janeiro/barra-do-pirai/acts",
+ "acts": 107,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de Barra do Piraí (SAPL)",
+ "name": "Barra do Piraí",
+ "code": "BR-RJ-BARRA-DO-PIRAI",
+ "language": "pt",
+ "coverage": "107 acts, 107 dated versions from 2022-03-16 to 2026-09-01; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2022-03-16",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de Barra do Piraí (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
